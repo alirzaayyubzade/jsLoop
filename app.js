@@ -74,6 +74,18 @@
 
 // console.log(fact);
 
+let n = 4;
+let starBox = " ";
+
+for (let i = 0; i < n; n--) {
+    for (j = 0; j <= n - 1; j++) {
+        starBox += '*';
+    }
+    console.log(starBox);
+    starBox = ' ';
+}
+
+
 
 
 
@@ -201,11 +213,11 @@
 
 
 
-let text = prompt('metni daxil edin');
+// let text = prompt('metni daxil edin');
 
 
 
-// TASK ------ 8 
+// TASK ------ 8
 
 
 // let i = text.length - 1;
@@ -219,12 +231,12 @@ let text = prompt('metni daxil edin');
 // TASK ------ 9
 
 
-let n = text.length - 1;
+// let n = text.length - 1;
 
-for (let i = 0; i <= n; i++) {
+// for (let i = 0; i <= n; i++) {
 
-    if (text[i] === '.') {
-        console.log(iff);
-    }
-}
+//     if (text[i] === '.') {
+//         console.log(i);
+//     }
+// }
 
